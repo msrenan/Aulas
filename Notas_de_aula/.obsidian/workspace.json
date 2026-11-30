@@ -81,14 +81,12 @@
             "id": "80e7a045035c2cc1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "IHC/Avaliação Analítica.md",
-                "mode": "source",
-                "source": false
+                "file": "images/Pasted image 20261129174838.png"
               },
-              "icon": "lucide-file",
-              "title": "Avaliação Analítica"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261129174838"
             }
           }
         ],
@@ -256,21 +254,21 @@
       "bases:Create new base": false
     }
   },
-  "active": "80e7a045035c2cc1",
+  "active": "b2df356850c6c8e7",
   "lastOpenFiles": [
-    "Pasted image 20261130102456.png",
-    "Pasted image 20261130101347.png",
-    "Pasted image 20261130101219.png",
-    "Pasted image 20261130101207.png",
-    "Pasted image 20261130101152.png",
-    "IHC/Prototipação.md",
+    "images/Pasted image 20261129174838.png",
     "IHC/Avaliação Analítica.md",
-    "Pasted image 20261130092208.png",
-    "Pasted image 20261130092109.png",
-    "Pasted image 20261130092017.png",
-    "Pasted image 20261130091825.png",
-    "Pasted image 20261130091742.png",
-    "Pasted image 20261130091705.png",
+    "images/Pasted image 20261130102456.png",
+    "images/Pasted image 20261130101347.png",
+    "images/Pasted image 20261130101219.png",
+    "images/Pasted image 20261130101207.png",
+    "images/Pasted image 20261130101152.png",
+    "IHC/Prototipação.md",
+    "images/Pasted image 20261130092208.png",
+    "images/Pasted image 20261130092109.png",
+    "images/Pasted image 20261130092017.png",
+    "images/Pasted image 20261130091825.png",
+    "images/Pasted image 20261130091742.png",
     "IHC/Solução de Design.md",
     "IHC/GOMS.md",
     "IHC/Fatores Humanos.md",
