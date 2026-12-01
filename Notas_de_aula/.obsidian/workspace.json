@@ -69,28 +69,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IHC/Fatores Humanos.md",
+                "file": "IA/Resumo P2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fatores Humanos"
-            }
-          },
-          {
-            "id": "80e7a045035c2cc1",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "images/Pasted image 20261129174838.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261129174838"
+              "title": "Resumo P2"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -254,8 +242,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "b2df356850c6c8e7",
+  "active": "fd7529ac42f47ab3",
   "lastOpenFiles": [
+    "Pasted image 20261201111303.png",
+    "Pasted image 20261201105353.png",
+    "Pasted image 20261201102100.png",
+    "Pasted image 20261201100752.png",
+    "IA/Resumo P1.md",
+    "IA/Resumo P2.md",
+    "IHC/Fatores Humanos.md",
+    "Untitled.md",
     "images/Pasted image 20261129174838.png",
     "IHC/Avaliação Analítica.md",
     "images/Pasted image 20261130102456.png",
@@ -265,14 +261,8 @@
     "images/Pasted image 20261130101152.png",
     "IHC/Prototipação.md",
     "images/Pasted image 20261130092208.png",
-    "images/Pasted image 20261130092109.png",
-    "images/Pasted image 20261130092017.png",
-    "images/Pasted image 20261130091825.png",
-    "images/Pasted image 20261130091742.png",
     "IHC/Solução de Design.md",
     "IHC/GOMS.md",
-    "IHC/Fatores Humanos.md",
-    "Untitled.md",
     "IHC/Personas e Cenários.md",
     "IHC/Requisitos de Design.md",
     "IHC/Usabilidade, Acessibilidade e Design Universal.md",
@@ -282,7 +272,6 @@
     "BD/Aula (15.10).md",
     "Redes/Aula de Segurança de redes.md",
     "BD/Aula (20.08).md",
-    "IA/Resumo P1.md",
     "IA/Aula (25.08).md",
     "IA/Aula (01.09).md",
     "ESW1/Aula (14.09).md",
@@ -291,7 +280,6 @@
     "Redes/Protocolo IRC.md",
     "PATOS/Aulão - Load Balancing e Firewall Userspace.md",
     "PATOS/Aulão - HTTP (08.04).md",
-    "Redes/Aula (08.09).md",
     "IA",
     "Redes",
     "IHC",
